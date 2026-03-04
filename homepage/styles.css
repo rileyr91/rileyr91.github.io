@@ -1,0 +1,28 @@
+ body{
+    background-color:#ADD8E6;
+  }
+  #map{
+    font-family: "Ribeye Marrow", serif;
+    text-align: center;
+  }
+
+  #index{
+    font-family: "Ribeye Marrow", serif;
+    text-align: center;
+  }
+
+  #essay{
+    font-family: "Ribeye Marrow", serif;
+    text-align: center;
+    text-indent: 20px;
+  }
+
+  #image{
+    text-align: center;
+    font-family: "Ribeye Marrow", serif;
+    font-size: 18px
+  }
+
+
+
+
